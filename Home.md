@@ -56,5 +56,5 @@ The following components will be attached to the Entity:
 
 ## Limitations
 * Burst Compiler support is only allowed in builds. All editor functionality must be non burstable. 
-    * You must wrap all `[BurstCompile]` jobs within `#if UNITY_EDITOR` tabs.
+    * You must wrap all `[BurstCompile]` jobs `#if !UNITY_EDITOR` defines.
 
