@@ -52,7 +52,7 @@ The following components will be attached to the Entity:
 * You must call `MiniAudioHandler.UnloadSound(uint handle)` with the correct audio handle. This 
   will properly free native memory and push the handle to a free list for reuse.
 * To unload a sound, you must delete the entity with the components mentioned above.
-
+    * All sounds are unloaded upon quitting.
 
 ## Limitations
 * Burst Compiler support is only allowed in builds. All editor functionality must be non burstable. 
